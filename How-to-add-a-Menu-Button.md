@@ -56,5 +56,7 @@ Now we need to create menu buttons with a title {title} in `__init__`, below `se
 ---
 
 ## Result
+<img width="994" height="633" alt="prealpha_menu_example" src="https://github.com/user-attachments/assets/6d942dce-a1ef-4f21-a2b7-0e624e9c8986" />
+
 
 **This should display a button in the menu that calls whatever you like to display.** This can be altered with any QWidget and combined to display content in the central layout.
