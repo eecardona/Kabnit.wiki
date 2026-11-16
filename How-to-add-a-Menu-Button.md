@@ -6,6 +6,7 @@ This section explains how to add menu buttons to the class.CollapsibleMenu in gu
 
 ### Before reading
 
+- THIS IS NOT A COPY PASTE SETUP
 - Example text is shown in code blocks.
 - {} denotes variables so you know where to enter values for yourself.
 - This can be used to add any widget, but I am specifying menu buttons to load content into the central content section.
