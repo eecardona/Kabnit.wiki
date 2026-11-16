@@ -15,7 +15,7 @@ This section explains how to add menu buttons to the class.CollapsibleMenu in gu
 
 ## Adding the function and the button
 
-Start by defining your function below the `__init__`. We will use displaying a table with PostgresTableModel as an example.
+Start by defining your function below the `__init__`. In our example we will display a table with PostgresTableModel.
 
 ### Step 1: Define your function
 
